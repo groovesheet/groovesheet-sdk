@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://www.groovesheet.net"><img src="assets/banner.png" alt="GrooveSheet SDK and CLI" width="100%"></a>
+</p>
+
 # @groovesheet/sdk
 
 The official SDK and command line for [GrooveSheet](https://www.groovesheet.net), the AI music transcription service by Kelin Studio Pte. Ltd. (Singapore). Search the sheet music library, turn audio into sheet music, MIDI and stems, poll jobs and download the results.
