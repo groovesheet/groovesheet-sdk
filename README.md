@@ -149,3 +149,9 @@ npm run generate    # refresh openapi.json and src/schema.ts from the live API
 ```
 
 MIT licensed. Copyright 2026 Kelin Studio Pte. Ltd.
+
+---
+
+<p align="center">
+  <a href="https://www.kelin.studio"><img src="assets/footer.png" alt="Kelin Studio, built in Singapore" width="100%"></a>
+</p>
